@@ -4,4 +4,4 @@ namespace NoesisVision.Annotations.Domain;
 
 [PublicAPI]
 [AttributeUsage(AttributeTargets.Class | AttributeTargets.Struct | AttributeTargets.Interface)]
-public class QueryAttribute : Attribute;
+public class QueryAttribute : DomainObjectAttribute;

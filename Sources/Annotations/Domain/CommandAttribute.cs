@@ -4,4 +4,4 @@ namespace NoesisVision.Annotations.Domain;
 
 [PublicAPI]
 [AttributeUsage(AttributeTargets.Class | AttributeTargets.Struct | AttributeTargets.Interface)]
-public class CommandAttribute : Attribute;
+public class CommandAttribute : DomainObjectAttribute;
