@@ -7,7 +7,7 @@
         <LangVersion>default</LangVersion>
         <RootNamespace>NoesisVision.Annotations</RootNamespace>
         <PackageId>NoesisVision.Annotations</PackageId>
-        <Version>0.1.2</Version>
+        <Version>0.1.3</Version>
         <Authors>NoesisVision</Authors>
         <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
         <Title>NoesisVision.Annotations</Title>
@@ -16,9 +16,9 @@
         <PackageLicenseExpression>CC-BY-SA-4.0</PackageLicenseExpression>
         <RepositoryUrl>https://github.com/NoesisVision/noesis-dotnet-annotations</RepositoryUrl>
         <Company>NoesisVision</Company>
-        <AssemblyVersion>0.1.2</AssemblyVersion>
-        <FileVersion>0.1.2</FileVersion>
-        <PackageReleaseNotes>CommandAttribute, QueryAttribute, EventAttribute as DomainObjectAttributes</PackageReleaseNotes>
+        <AssemblyVersion>0.1.3</AssemblyVersion>
+        <FileVersion>0.1.3</FileVersion>
+        <PackageReleaseNotes>DddApplicationService as DomainObjectAttributes</PackageReleaseNotes>
         <PackageReadmeFile>README.md</PackageReadmeFile>
         <AssemblyName>NoesisVision.Annotations</AssemblyName>
         <IsPackable>true</IsPackable>
