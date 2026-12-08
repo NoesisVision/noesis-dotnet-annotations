@@ -4,11 +4,6 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Annotations", "Sources\Anno
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Sources", "Sources", "{B8EC763D-E070-4382-BF7D-2DA264E0FACC}"
 EndProject
-Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "GitHub", "GitHub", "{9ADFD6E2-8AF4-47B2-9845-3DF19C10E04A}"
-	ProjectSection(SolutionItems) = preProject
-		GitHub\publish-annotations.yml = GitHub\publish-annotations.yml
-	EndProjectSection
-EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
