@@ -8,7 +8,7 @@
         <LangVersion>latest</LangVersion>
         <RootNamespace>NoesisVision.Annotations</RootNamespace>
         <PackageId>NoesisVision.Annotations</PackageId>
-        <Version>0.2.0</Version>
+        <Version>0.2.1</Version>
         <Authors>NoesisVision</Authors>
         <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
         <Title>NoesisVision.Annotations</Title>
@@ -17,39 +17,9 @@
         <PackageLicenseExpression>CC-BY-SA-4.0</PackageLicenseExpression>
         <RepositoryUrl>https://github.com/NoesisVision/noesis-dotnet-annotations</RepositoryUrl>
         <Company>NoesisVision</Company>
-        <AssemblyVersion>0.2.0</AssemblyVersion>
-        <FileVersion>0.2.0</FileVersion>
-        <PackageReleaseNotes>Overall redesign of the annotations. This release contains breaking changes.
-
-Target framework:
-- Changed from net6.0 to netstandard2.0, so the package can be used from .NET Framework 4.6.1+, .NET Core and .NET 5+.
-
-Namespaces:
-- Namespaces were reorganized into NoesisVision.Annotations.Logical, NoesisVision.Annotations.Infrastructure and NoesisVision.Annotations.Organization.
-- NoesisVision.Annotations.Domain, .Domain.DDD, .Technology, .Technology.CleanArchitecture and .People were removed.
-
-Renamed attributes:
-- The Ddd prefix was removed: DddAggregate, DddEntity, DddValueObject, DddFactory, DddRepository, DddDomainService and DddApplicationService are now Aggregate, Entity, ValueObject, Factory, Repository, DomainService and ApplicationService.
-- DomainBehavior is now Behavior.
-- ShortDescription is now Definition.
-- ExcludeFromDocs is now ExcludeFromScan.
-- SkipNamespaceInDomainModulesHierarchy is now SkipNamespacePartInModulesHierarchy.
-- CoreConcept is replaced by Tag(Tag.CoreConcept).
-
-New attributes:
-- Ports and adapters: InAdapter, OutAdapter, Gateway, Provider, Publisher.
-- Other: TechnicalService, ConnectsTo, IsNotSourceOfTruth, Library, Tag.
-
-Removed attributes:
-- DddBoundedContext, DddDomainEvent (use Event), DomainModel, NotDomainModel, DomainModule, DomainObject, EntryPoint, Process, Scenario, TriggeredBy, ReadModel, PublicContract, ExternalContract, ExternalSystem, ExternalSystemIntegration, Actor, Database, Tier, Exemplary.
-- Clean Architecture layer attributes (EntitiesLayer, UseCasesLayer, AdaptersLayer, FrameworkLayer) were removed. Use Layer instead.
-
-Other changes:
-- All attributes inherit directly from System.Attribute and declare explicit AttributeUsage targets.
-- ApplyOnNamespace properties use set instead of init.
-- AggregateAttribute no longer uses CallerMemberName.
-- All attributes have XML documentation with references to well-known resources.
-- The JetBrains.Annotations dependency was removed.</PackageReleaseNotes>
+        <AssemblyVersion>0.2.1</AssemblyVersion>
+        <FileVersion>0.2.1</FileVersion>
+        <PackageReleaseNotes>ValueObject can now be applied to enums.</PackageReleaseNotes>
         <PackageReadmeFile>README.md</PackageReadmeFile>
         <AssemblyName>NoesisVision.Annotations</AssemblyName>
         <IsPackable>true</IsPackable>
