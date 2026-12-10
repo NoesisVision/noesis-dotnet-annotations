@@ -8,7 +8,7 @@
         <LangVersion>latest</LangVersion>
         <RootNamespace>NoesisVision.Annotations</RootNamespace>
         <PackageId>NoesisVision.Annotations</PackageId>
-        <Version>0.2.1</Version>
+        <Version>0.2.2</Version>
         <Authors>NoesisVision</Authors>
         <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
         <Title>NoesisVision.Annotations</Title>
@@ -17,9 +17,9 @@
         <PackageLicenseExpression>CC-BY-SA-4.0</PackageLicenseExpression>
         <RepositoryUrl>https://github.com/NoesisVision/noesis-dotnet-annotations</RepositoryUrl>
         <Company>NoesisVision</Company>
-        <AssemblyVersion>0.2.1</AssemblyVersion>
-        <FileVersion>0.2.1</FileVersion>
-        <PackageReleaseNotes>ValueObject can now be applied to enums.</PackageReleaseNotes>
+        <AssemblyVersion>0.2.2</AssemblyVersion>
+        <FileVersion>0.2.2</FileVersion>
+        <PackageReleaseNotes>Event and ValueObject can now be applied to interfaces. Added Dto attribute.</PackageReleaseNotes>
         <PackageReadmeFile>README.md</PackageReadmeFile>
         <AssemblyName>NoesisVision.Annotations</AssemblyName>
         <IsPackable>true</IsPackable>
